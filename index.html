@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f1e8" />
+    <meta name="description" content="Découvrez le menu de Dar Zhar Café & Kitchen : café, cuisine marocaine et plats favoris." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Dar Zhar — Café & Kitchen" />
+    <meta property="og:description" content="Explorez le menu de Dar Zhar Café & Kitchen." />
+    <meta property="og:image" content="assets/dar-zhar-cover.jpg" />
+    <title>Dar Zhar — Café & Kitchen</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="menu.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="demo-strip" id="demo-note" role="note"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Dar Zhar, accueil">
+        <span class="brand-mark" aria-hidden="true">ز</span>
+        <span class="brand-copy"><strong>Dar Zhar</strong><small>Café & Kitchen</small></span>
+      </a>
+      <nav class="header-nav" aria-label="Navigation principale"><a href="#menu" id="nav-menu"></a></nav>
+      <div class="language-switch" aria-label="Choisir la langue">
+        <button type="button" data-language="fr" aria-pressed="true">FR</button>
+        <button type="button" data-language="ar" aria-pressed="false">ع</button>
+        <button type="button" data-language="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span><span id="hero-eyebrow"></span></p>
+          <h1 id="hero-title"></h1>
+          <p class="hero-description" id="hero-description"></p>
+          <div class="hero-actions"><a class="button button-dark" href="#menu"><span id="hero-cta"></span><span aria-hidden="true">↘</span></a></div>
+          <div class="hero-meta"><div class="meta-icon" aria-hidden="true">☼</div><div><strong id="hero-meta-title"></strong><span id="hero-meta-copy"></span></div></div>
+        </div>
+        <div class="hero-art"><img id="hero-photo" src="assets/dar-zhar-cover.jpg" alt="" /><div class="hero-art-shade"></div><div class="art-caption"><span class="caption-line"></span><span id="hero-art-caption"></span></div><div class="art-stamp" aria-hidden="true"><span>ز</span><small>دار زهر</small></div><div class="art-note"><span class="note-sparkle">✳</span><span id="art-note"></span></div></div>
+      </section>
+
+      <section class="menu-section section-wrap" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span><span id="menu-eyebrow"></span></p><h2 id="menu-title"></h2></div><p class="section-intro" id="menu-intro"></p></div>
+        <div class="menu-tools"><div class="category-list" id="categories" aria-label="Menu categories"></div><label class="search-box"><span aria-hidden="true">⌕</span><input id="menu-search" type="search" autocomplete="off" /></label></div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <div class="menu-grid" id="menu-grid"></div>
+        <div class="empty-state" id="empty-state" hidden></div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">ز</span><span class="brand-copy"><strong>Dar Zhar</strong><small>Café & Kitchen</small></span></a><p id="footer-note"></p><a class="back-top" href="#top"><span id="back-top"></span><span aria-hidden="true">↑</span></a></footer>
+    <dialog class="dish-dialog" id="dish-dialog" aria-labelledby="dialog-title"><button class="dialog-close" id="dialog-close" type="button" aria-label="Close">×</button><div id="dialog-content"></div></dialog>
+  </body>
+</html>
